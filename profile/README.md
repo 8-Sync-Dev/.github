@@ -49,8 +49,8 @@
       Decision API.
     </td>
     <td colspan="2" valign="top">
-      <h3>🛤️ <a href="https://github.com/8-Sync-Dev/8sync">8sync</a> · open source</h3>
-      One Rust binary that runs Claude Code on autopilot, with rails: five levels of hands-off work, guard, verify and stop gates. Windows · macOS · Linux.
+      <h3>🛤️ <a href="https://8syncdev.com">8sync</a> · core private</h3>
+      One Rust binary that runs Claude Code on autopilot, with rails: five levels of hands-off work, guard, verify and stop gates. Windows · macOS · Linux. Public releases: <a href="https://github.com/8-Sync-Dev/zus-releases">zus-releases</a>, <a href="https://github.com/8-Sync-Dev/kilop-releases">kilop-releases</a>.
     </td>
   </tr>
 </table>
@@ -59,7 +59,7 @@
 
 | Repo | | |
 | --- | --- | --- |
-| [**8sync**](https://github.com/8-Sync-Dev/8sync) | Claude Code on autopilot, with rails | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/8sync?style=flat-square&color=017FFD) |
+| [**8sync**](https://8syncdev.com) | 8sync core (private) — public releases: [zus-releases](https://github.com/8-Sync-Dev/zus-releases), [kilop-releases](https://github.com/8-Sync-Dev/kilop-releases) | |
 | [**flash-term**](https://github.com/8-Sync-Dev/flash-term) | Windows 11 terminal setup: WezTerm, CLI tools, dev runtimes, local GGUF server | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/flash-term?style=flat-square&color=017FFD) |
 | [**claude-desktop-linux**](https://github.com/8-Sync-Dev/claude-desktop-linux) | One-command installer for Claude Desktop on Linux | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/claude-desktop-linux?style=flat-square&color=017FFD) |
 | [**zus-releases**](https://github.com/8-Sync-Dev/zus-releases) · [**scoop-zus**](https://github.com/8-Sync-Dev/scoop-zus) | Signed ZUS installers, and `scoop install zus` on Windows | ![release](https://img.shields.io/github/v/release/8-Sync-Dev/zus-releases?style=flat-square&color=4CAF0A&label=ZUS) |

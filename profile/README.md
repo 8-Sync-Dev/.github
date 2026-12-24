@@ -17,10 +17,6 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>⚡ <a href="https://zus.8syncdev.com">ZUS</a></h3>
-      Local-first AI IDE with a plan → act → verify coding agent. Tauri 2 + Rust, 22.3 MB installer. Your code stays on your machine.
-    </td>
-    <td width="33%" valign="top">
       <h3>🧩 <a href="https://coding.8syncdev.com">8 Sync Coding</a></h3>
       In-browser algorithm arena: a curated DSA catalog with live judging in many languages.
     </td>
@@ -28,12 +24,12 @@
       <h3>🎓 <a href="https://course.8syncdev.com">8 Sync Courses</a></h3>
       Programming and AI courses built around understanding, not copying.
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
+    <td width="33%" valign="top">
       <h3>📰 <a href="https://news.8syncdev.com">8 Sync News</a></h3>
       AI and engineering news for developers.
     </td>
+  </tr>
+  <tr>
     <td valign="top">
       <h3>🧲 AcoLeads</h3>
       AI CRM and chatbot: ReAct agents with GraphRAG retrieval that qualify and nurture leads.
@@ -42,13 +38,13 @@
       <h3>🧠 <a href="https://mind0.8syncdev.com">mind0</a></h3>
       Session memory for AI agents: Retain → Extract → Recall → Reflect, with fact supersession and cost telemetry.
     </td>
-  </tr>
-  <tr>
     <td valign="top">
       <h3>🎯 <a href="https://tia.8syncdev.com">TIA</a></h3>
       Decision API.
     </td>
-    <td colspan="2" valign="top">
+  </tr>
+  <tr>
+    <td colspan="3" valign="top">
       <h3>🛤️ <a href="https://github.com/8-Sync-Dev/8sync">8sync</a> · open source</h3>
       One Rust binary that runs Claude Code on autopilot, with rails: five levels of hands-off work, guard, verify and stop gates. Windows · macOS · Linux.
     </td>
@@ -62,7 +58,6 @@
 | [**8sync**](https://github.com/8-Sync-Dev/8sync) | Claude Code on autopilot, with rails | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/8sync?style=flat-square&color=017FFD) |
 | [**flash-term**](https://github.com/8-Sync-Dev/flash-term) | Windows 11 terminal setup: WezTerm, CLI tools, dev runtimes, local GGUF server | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/flash-term?style=flat-square&color=017FFD) |
 | [**claude-desktop-linux**](https://github.com/8-Sync-Dev/claude-desktop-linux) | One-command installer for Claude Desktop on Linux | ![stars](https://img.shields.io/github/stars/8-Sync-Dev/claude-desktop-linux?style=flat-square&color=017FFD) |
-| [**zus-releases**](https://github.com/8-Sync-Dev/zus-releases) · [**scoop-zus**](https://github.com/8-Sync-Dev/scoop-zus) | Signed ZUS installers, and `scoop install zus` on Windows | ![release](https://img.shields.io/github/v/release/8-Sync-Dev/zus-releases?style=flat-square&color=4CAF0A&label=ZUS) |
 
 ## 🧰 How we build
 
